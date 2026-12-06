@@ -21,6 +21,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+      - name: drop the radar chart, language pie and star/fork counts
+        run: python3 scripts/trim_3d.py
       - name: commit
         run: |
           git config user.name "github-actions[bot]"
