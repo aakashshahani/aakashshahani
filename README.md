@@ -2,7 +2,7 @@
 
 I build systems from the engine up, then check them against the real thing: a matching engine against a full Nasdaq trading day, a GPU renderer against the paper it reimplements, a market-data recorder against the exchange's own numbers. When the check says I was wrong, that goes in the README too.
 
-[Portfolio](https://aakashshahani.vercel.app) &nbsp;|&nbsp; [LinkedIn](https://linkedin.com/in/aakash-shahani) &nbsp;|&nbsp; [aakashshahani21@gmail.com](mailto:aakashshahani21@gmail.com)
+[Portfolio](https://aakashshahani.vercel.app) &nbsp;|&nbsp; [LinkedIn](https://linkedin.com/in/aakash-shahani) &nbsp;|&nbsp; [aakashshahani76@gmail.com](mailto:aakashshahani76@gmail.com)
 
 ## Built from scratch
 
@@ -67,3 +67,10 @@ An exchange, from the matching engine up, tested on real markets.
 - **ML:** PyTorch, Hugging Face, LoRA, scikit-learn, XGBoost, CLIP, Segment Anything
 - **Systems and data:** Kafka, Spark, Airflow, dbt, Apache Iceberg, PostgreSQL and pgvector, FastAPI, WebGPU, WebAssembly
 - **Infrastructure:** AWS, Terraform, Docker, GitHub Actions
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aakashshahani/aakashshahani/output/github-snake-dark.svg">
+  <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/aakashshahani/aakashshahani/output/github-snake.svg">
+</picture>
