@@ -55,7 +55,7 @@ An exchange, from the matching engine up, tested on real markets.
 - **[TradePulse](https://github.com/aakashshahani/tradepulse)** ([watch it live](https://tradepulse-live.vercel.app)): Live Coinbase trades through Kafka and Spark Structured Streaming into OHLC candles, exactly once, proven by a mid-stream crash test.
 - **[FraudGuard](https://github.com/aakashshahani/fraudguard)** ([see the trade-off](https://fraudguard-ml.vercel.app)): Fraud model on 590K IEEE-CIS transactions under a leakage-free protocol, reaching PR-AUC about 15 times the base rate, served in 2.3 ms.
 - **[NewsRec](https://github.com/aakashshahani/newsrec)** ([try it](https://newsrec.vercel.app)): Cold-start news recommender whose two-tower retriever beats ID-based baselines by 0.124 AUC, served from FAISS at 1.2 ms p99, and running live in your browser.
-- **[protein-binding-esm-lora](https://github.com/aakashshahani/protein-binding-esm-lora)**: ESM-2 fine-tuned with LoRA to predict small-molecule binding sites on proteins, within 0.034 MCC of the published method; also found 46% train-test leakage in the standard benchmark.
+- **[protein-binding-esm-lora](https://github.com/aakashshahani/protein-binding-esm-lora)** ([see it in 3D](https://protein-binding-sites.vercel.app)): ESM-2 fine-tuned with LoRA to predict small-molecule binding sites on proteins, within 0.034 MCC of the published method; also found 46% train-test leakage in the standard benchmark.
 
 ## Now
 
