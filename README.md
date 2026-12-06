@@ -54,7 +54,7 @@ An exchange, from the matching engine up, tested on real markets.
 - **[PokerSim](https://github.com/aakashshahani/pokersim)** ([play it](https://pokersim-ai.vercel.app)): A platform for testing AI agents under hidden information. Tool-calling LLM agents play poker and a sealed-bid auction, scored with bb/100 confidence intervals and an Elo ladder, and the auction recovers known game theory. The live table runs in your browser: the Python engine compiled to WebAssembly.
 - **[TradePulse](https://github.com/aakashshahani/tradepulse)**: Live Coinbase trades through Kafka and Spark Structured Streaming into OHLC candles, exactly once, proven by a mid-stream crash test.
 - **[FraudGuard](https://github.com/aakashshahani/fraudguard)**: Fraud model on 590K IEEE-CIS transactions under a leakage-free protocol, reaching PR-AUC about 15 times the base rate.
-- **[NewsRec](https://github.com/aakashshahani/newsrec)**: Cold-start news recommender whose two-tower retriever beats ID-based baselines by 0.124 AUC, served from FAISS at 2.8 ms p99.
+- **[NewsRec](https://github.com/aakashshahani/newsrec)** ([try it](https://newsrec.vercel.app)): Cold-start news recommender whose two-tower retriever beats ID-based baselines by 0.124 AUC, served from FAISS at 1.3 ms p99, and running live in your browser.
 - **[protein-binding-esm-lora](https://github.com/aakashshahani/protein-binding-esm-lora)**: ESM-2 fine-tuned with LoRA to predict small-molecule binding sites on proteins, within 0.034 MCC of the published method; also found 46% train-test leakage in the standard benchmark.
 
 ## Now
