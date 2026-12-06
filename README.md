@@ -1,73 +1,69 @@
-<h1 align="center">Hi, I'm Aakash 👋</h1>
+# Aakash Shahani
 
-<p align="center">
-  <b>Software / ML Engineer</b> · B.S. Computer Science @ University of South Florida
-</p>
+I build systems from the engine up, then check them against the real thing: a matching engine against a full Nasdaq trading day, a GPU renderer against the paper it reimplements, a market-data recorder against the exchange's own numbers. When the check says I was wrong, that goes in the README too.
 
-<p align="center">
-  <a href="https://aakashshahani.vercel.app"><img src="https://img.shields.io/badge/Portfolio-aakashshahani.vercel.app-0b7285?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/aakash-shahani"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:aakashs@usf.edu"><img src="https://img.shields.io/badge/Email-aakashs@usf.edu-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+[Portfolio](https://aakashshahani.vercel.app) &nbsp;|&nbsp; [LinkedIn](https://linkedin.com/in/aakash-shahani) &nbsp;|&nbsp; [aakashshahani21@gmail.com](mailto:aakashshahani21@gmail.com)
 
----
+## Built from scratch
 
-I build production-grade ML and data systems: real-time streaming pipelines, batch data lakehouses on AWS, agentic RAG platforms, fraud models, and AI agents that reason under uncertainty. I care about rigor, honest evaluation, leakage-free pipelines, and tests that fail on the right things.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://tickforge-exchange.vercel.app"><img src="assets/tickforge.webp" alt="tickforge: Coinbase's bitcoin order book drawn live as a heatmap" width="100%"></a>
+</td>
+<td width="50%" valign="top">
 
-- 🔭 **Now:** ML Research Assistant at the CSSAI Lab, classifying negotiation behavior with RoBERTa, GPT, and LLaMA 3 (validated against human labels at κ 0.76).
-- 🛠️ **Building:** [ScholarLens](https://github.com/aakashshahani/ScholarLens) (agentic research platform) and [PokerSim](https://github.com/aakashshahani/pokersim) (AI agents under hidden information).
-- 🌱 **Into:** distributed systems, LLM agents, and applied ML.
-- 🎯 **Open to** software, ML, and data engineering roles.
-- 📫 **Reach me:** [aakashs@usf.edu](mailto:aakashs@usf.edu)
+### [tickforge](https://github.com/aakashshahani/tickforge)
+An exchange, from the matching engine up, tested on real markets.
 
-## 🧰 Tech stack
+- **12 to 14 million orders a second** on one core, ~110 ns median, in C++20
+- A full Nasdaq trading day, **368 million messages in 132 s**, without losing an order
+- Live 2026 bitcoin, ether and solana order books, recorded on two feeds with failover
+- Backtests that model your place in the queue, spoofing surveillance, and a backup that takes over **~10 ms** after a crash
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-<br/>
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/-XGBoost-337AB7?style=flat-square)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-<br/>
-![Airflow](https://img.shields.io/badge/-Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![dbt](https://img.shields.io/badge/-dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
-![Apache Iceberg](https://img.shields.io/badge/-Apache%20Iceberg-1F97C0?style=flat-square&logo=apache&logoColor=white)
-![Kafka](https://img.shields.io/badge/-Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Spark](https://img.shields.io/badge/-Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-<br/>
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Athena](https://img.shields.io/badge/-Athena-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-<br/>
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Grafana](https://img.shields.io/badge/-Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+**[Open the live terminal](https://tickforge-exchange.vercel.app/live)** or [trade against the bots](https://tickforge-exchange.vercel.app/play)
 
-## 📌 Featured projects
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://splatforge3d.vercel.app"><img src="assets/splatforge.webp" alt="splatforge: flying through a 3D scene reconstructed from photos" width="100%"></a>
+</td>
+<td width="50%" valign="top">
 
-| Project | Description |
-| :------ | :---------- |
-| **[ScholarLens](https://github.com/aakashshahani/ScholarLens)** · [live](https://scholarlens-research.vercel.app) | Agentic RAG platform that flags contradictions across papers (macro-F1 0.788), cutting ~90% of LLM calls. FastAPI · Next.js · pgvector. |
-| **[UrbanFlow](https://github.com/aakashshahani/urbanflow)** | Urban-mobility **data lakehouse**: Airflow → Apache Iceberg on S3 → dbt star schema → Athena. Cut Athena bytes scanned 97% via partition pruning; deployed on AWS with Terraform. |
-| **[PokerSim](https://github.com/aakashshahani/pokersim)** | Platform for evaluating AI agents under hidden information. Tool-calling agents, honest bb/100 + Elo eval, a live web table. |
-| **[TradePulse](https://github.com/aakashshahani/tradepulse)** | Real-time streaming pipeline: live trades → Kafka → Spark → OHLC candles with exactly-once guarantees. |
-| **[FraudGuard](https://github.com/aakashshahani/fraudguard)** | Leakage-free fraud ML on 590K transactions, ~15× base-rate PR-AUC. XGBoost · SHAP · FastAPI. |
-| **[NewsRec](https://github.com/aakashshahani/newsrec)** | Cold-start news recommender; two-tower retriever beats ID baselines by +0.124 AUC, served at 2.8ms p99. |
+### [splatforge](https://github.com/aakashshahani/splatforge)
+3D Gaussian Splatting, written from scratch: photos in, a 3D scene you can fly through out.
 
-## 📊 GitHub stats
+- Hand-written **CUDA** forward and backward kernels, checked against a PyTorch reference
+- **Beats the original paper** on PSNR and SSIM on all 4 benchmark scenes, trained on a 4 GB laptop GPU
+- A **WebGPU** viewer that streams 1.9 million splats into the browser
+- Search the scene with words: "bookshelf" lights up the bookshelf (CLIP + Segment Anything)
 
-<!-- Both images are generated by GitHub Actions and committed to this repo, so
-     they always load (no rate-limited third-party service). -->
-<p align="center">
-  <img width="460" src="./stats/github-stats-dark.svg" alt="GitHub language stats" />
-</p>
+**[Fly through the scenes](https://splatforge3d.vercel.app)**
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/aakashshahani/aakashshahani/output/github-snake-dark.svg" alt="Contribution graph snake" />
-</p>
+</td>
+</tr>
+</table>
+
+## More projects
+
+- **[ScholarLens](https://github.com/aakashshahani/ScholarLens)** ([live](https://scholarlens-research.vercel.app)): Agentic RAG platform that finds contradictions between research papers at macro-F1 0.79, with over 90% of LLM calls cut by a retrieval pre-filter.
+- **[UrbanFlow](https://github.com/aakashshahani/urbanflow)**: Data lakehouse on AWS (Airflow, Apache Iceberg on S3, a dbt star schema, Athena and Trino), where partitioning cut bytes scanned by 97%.
+- **[TradePulse](https://github.com/aakashshahani/tradepulse)**: Live Coinbase trades through Kafka and Spark Structured Streaming into OHLC candles, exactly once, proven by a mid-stream crash test.
+- **[FraudGuard](https://github.com/aakashshahani/fraudguard)**: Fraud model on 590K IEEE-CIS transactions under a leakage-free protocol, reaching PR-AUC about 15 times the base rate.
+- **[NewsRec](https://github.com/aakashshahani/newsrec)**: Cold-start news recommender whose two-tower retriever beats ID-based baselines by 0.124 AUC, served from FAISS at 2.8 ms p99.
+- **[protein-binding-esm-lora](https://github.com/aakashshahani/protein-binding-esm-lora)**: ESM-2 fine-tuned with LoRA to predict small-molecule binding sites on proteins, within 0.034 MCC of the published method; also found 46% train-test leakage in the standard benchmark.
+
+## Now
+
+- **AI/ML Engineer at USF's CSSAI Lab.** Benchmarking frontier LLMs as annotators of negotiation strategy, reaching macro-F1 0.79 on 1,030 human-labeled turns, ahead of every trained baseline. Paper under review at *Computers in Human Behavior*.
+- **Before that:** software engineering intern at Premium Toys, building a Python service that posts about 15,000 multi-currency transactions a month into the accounting system (still running), and machine learning research intern at USF.
+- **B.S. Computer Science**, University of South Florida.
+- **Open to** software, quant and trading systems, ML and data engineering roles.
+
+## Toolbox
+
+- **Languages:** Python, C++, CUDA, TypeScript, SQL, WGSL
+- **ML:** PyTorch, Hugging Face, LoRA, scikit-learn, XGBoost, CLIP, Segment Anything
+- **Systems and data:** Kafka, Spark, Airflow, dbt, Apache Iceberg, PostgreSQL and pgvector, FastAPI, WebGPU, WebAssembly
+- **Infrastructure:** AWS, Terraform, Docker, GitHub Actions
