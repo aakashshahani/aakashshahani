@@ -21,6 +21,8 @@ An exchange, from the matching engine up, tested on real markets.
 - Live 2026 bitcoin, ether and solana order books, recorded on two feeds with failover
 - Backtests that model your place in the queue, spoofing surveillance, and a backup that takes over **~10 ms** after a crash
 
+[![Bitcoin on Coinbase right now](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.coinbase.com%2Fv2%2Fprices%2FBTC-USD%2Fspot&query=%24.data.amount&prefix=%24&label=BTC-USD%20on%20Coinbase&color=0b7285&style=flat-square&cacheSeconds=300)](https://tickforge-exchange.vercel.app/live)
+
 **[Open the live terminal](https://tickforge-exchange.vercel.app/live)** or [trade against the bots](https://tickforge-exchange.vercel.app/play)
 
 </td>
@@ -49,6 +51,7 @@ An exchange, from the matching engine up, tested on real markets.
 
 - **[ScholarLens](https://github.com/aakashshahani/ScholarLens)** ([live](https://scholarlens-research.vercel.app)): Agentic RAG platform that finds contradictions between research papers at macro-F1 0.79, with over 90% of LLM calls cut by a retrieval pre-filter.
 - **[UrbanFlow](https://github.com/aakashshahani/urbanflow)**: Data lakehouse on AWS (Airflow, Apache Iceberg on S3, a dbt star schema, Athena and Trino), where partitioning cut bytes scanned by 97%.
+- **[PokerSim](https://github.com/aakashshahani/pokersim)**: A platform for testing AI agents under hidden information. Tool-calling LLM agents play poker and a sealed-bid auction, scored with bb/100 confidence intervals and an Elo ladder, and the auction recovers known game theory. Has a live table you can sit down at.
 - **[TradePulse](https://github.com/aakashshahani/tradepulse)**: Live Coinbase trades through Kafka and Spark Structured Streaming into OHLC candles, exactly once, proven by a mid-stream crash test.
 - **[FraudGuard](https://github.com/aakashshahani/fraudguard)**: Fraud model on 590K IEEE-CIS transactions under a leakage-free protocol, reaching PR-AUC about 15 times the base rate.
 - **[NewsRec](https://github.com/aakashshahani/newsrec)**: Cold-start news recommender whose two-tower retriever beats ID-based baselines by 0.124 AUC, served from FAISS at 2.8 ms p99.
@@ -69,6 +72,11 @@ An exchange, from the matching engine up, tested on real markets.
 - **Infrastructure:** AWS, Terraform, Docker, GitHub Actions
 
 <br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg">
+  <img alt="My GitHub contributions as a 3D city" src="profile-3d-contrib/profile-season-animate.svg">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aakashshahani/aakashshahani/output/github-snake-dark.svg">
