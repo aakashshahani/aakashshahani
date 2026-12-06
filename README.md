@@ -74,11 +74,6 @@ An exchange, from the matching engine up, tested on real markets.
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg?v=2">
-  <img alt="My GitHub contributions as a 3D city" src="profile-3d-contrib/profile-season-animate.svg?v=2">
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aakashshahani/aakashshahani/output/github-snake-dark.svg">
   <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/aakashshahani/aakashshahani/output/github-snake.svg">
 </picture>
