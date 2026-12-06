@@ -50,7 +50,7 @@ An exchange, from the matching engine up, tested on real markets.
 ## More projects
 
 - **[ScholarLens](https://github.com/aakashshahani/ScholarLens)** ([live](https://scholarlens-research.vercel.app)): Agentic RAG platform that finds contradictions between research papers at macro-F1 0.79, with over 90% of LLM calls cut by a retrieval pre-filter.
-- **[UrbanFlow](https://github.com/aakashshahani/urbanflow)**: Data lakehouse on AWS (Airflow, Apache Iceberg on S3, a dbt star schema, Athena and Trino), where partitioning cut bytes scanned by 97%.
+- **[UrbanFlow](https://github.com/aakashshahani/urbanflow)** ([see the map](https://urbanflow-nyc.vercel.app)): Data lakehouse on AWS (Airflow, Apache Iceberg on S3, a dbt star schema, Athena and Trino), where partitioning cut bytes scanned by 97%.
 - **[PokerSim](https://github.com/aakashshahani/pokersim)** ([play it](https://pokersim-ai.vercel.app)): A platform for testing AI agents under hidden information. Tool-calling LLM agents play poker and a sealed-bid auction, scored with bb/100 confidence intervals and an Elo ladder, and the auction recovers known game theory. The live table runs in your browser: the Python engine compiled to WebAssembly.
 - **[TradePulse](https://github.com/aakashshahani/tradepulse)**: Live Coinbase trades through Kafka and Spark Structured Streaming into OHLC candles, exactly once, proven by a mid-stream crash test.
 - **[FraudGuard](https://github.com/aakashshahani/fraudguard)**: Fraud model on 590K IEEE-CIS transactions under a leakage-free protocol, reaching PR-AUC about 15 times the base rate.
