@@ -1,6 +1,6 @@
 # Aakash Shahani
 
-I build systems from the engine up, then check them against the real thing: a matching engine against a full Nasdaq trading day, a GPU renderer against the paper it reimplements, a market-data recorder against the exchange's own numbers. When the check says I was wrong, that goes in the README too.
+Software and ML engineer in Tampa, Florida. I build trading systems, machine learning models and data pipelines. Each project below is tested on real data: the matching engine on a full Nasdaq trading day, the 3D renderer against the paper it reimplements, the market-data recorder against Coinbase's own numbers. Each README also lists the mistakes I found.
 
 [Portfolio: all nine projects running live](https://aakashshahani.vercel.app) &nbsp;|&nbsp; [LinkedIn](https://linkedin.com/in/aakash-shahani) &nbsp;|&nbsp; [aakashshahani76@gmail.com](mailto:aakashshahani76@gmail.com)
 
@@ -14,7 +14,7 @@ I build systems from the engine up, then check them against the real thing: a ma
 <td width="50%" valign="top">
 
 ### [tickforge](https://github.com/aakashshahani/tickforge)
-An exchange, from the matching engine up, tested on real markets.
+An exchange and matching engine in C++, tested on real market data.
 
 - **12 to 14 million orders a second** on one core, ~110 ns median, in C++20
 - A full Nasdaq trading day, **368 million messages in 132 s**, without losing an order
@@ -34,7 +34,7 @@ An exchange, from the matching engine up, tested on real markets.
 <td width="50%" valign="top">
 
 ### [splatforge](https://github.com/aakashshahani/splatforge)
-3D Gaussian Splatting, written from scratch: photos in, a 3D scene you can fly through out.
+3D Gaussian Splatting implemented from scratch: it reconstructs a 3D scene from photos, which you can fly through in the browser.
 
 - Hand-written **CUDA** forward and backward kernels, checked against a PyTorch reference
 - **Beats the original paper** on PSNR and SSIM on all 4 benchmark scenes, trained on a 4 GB laptop GPU
