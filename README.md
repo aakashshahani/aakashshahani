@@ -74,8 +74,8 @@ An exchange, from the matching engine up, tested on real markets.
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg">
-  <img alt="My GitHub contributions as a 3D city" src="profile-3d-contrib/profile-season-animate.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg?v=2">
+  <img alt="My GitHub contributions as a 3D city" src="profile-3d-contrib/profile-season-animate.svg?v=2">
 </picture>
 
 <picture>
