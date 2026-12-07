@@ -3,9 +3,9 @@
 <p align="center">I build trading systems, machine learning models and data pipelines, and test each one on real data: the matching engine on a full Nasdaq trading day, the 3D renderer against the paper it reimplements, the market-data recorder against Coinbase's own numbers. Every project below runs live in your browser.</p>
 
 <p align="center">
-  <a href="https://aakashshahani.github.io"><img src="https://img.shields.io/badge/Portfolio-aakashshahani.github.io-0b1a33?style=for-the-badge&labelColor=03050a" alt="Portfolio: aakashshahani.github.io"></a>
+  <a href="https://aakashshahani.github.io"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googleearth&logoColor=5fe3c8" alt="Portfolio"></a>
   <a href="https://linkedin.com/in/aakash-shahani"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:aakashshahani76@gmail.com"><img src="https://img.shields.io/badge/Email-aakashshahani76%40gmail.com-03050a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: aakashshahani76@gmail.com"></a>
+  <a href="mailto:aakashshahani76@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail" alt="Email"></a>
 </p>
 
 ## Built from scratch
@@ -73,45 +73,45 @@ An exchange and matching engine in C++, tested on real market data.
 ## Toolbox
 
 <p>
-  <img src="https://img.shields.io/badge/Python-0b1220?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/C%2B%2B-0b1220?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/CUDA-0b1220?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA">
-  <img src="https://img.shields.io/badge/TypeScript-0b1220?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/SQL-0b1220?style=flat-square" alt="SQL">
-  <img src="https://img.shields.io/badge/WGSL-0b1220?style=flat-square" alt="WGSL">
+  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python" alt="Python">
+  <img src="https://img.shields.io/badge/C%2B%2B-000000?style=for-the-badge&logo=cplusplus" alt="C++">
+  <img src="https://img.shields.io/badge/CUDA-000000?style=for-the-badge&logo=nvidia" alt="CUDA">
+  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript" alt="TypeScript">
+  <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge" alt="SQL">
+  <img src="https://img.shields.io/badge/WGSL-000000?style=for-the-badge" alt="WGSL">
 </p>
 <p>
-  <img src="https://img.shields.io/badge/PyTorch-0b1220?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
-  <img src="https://img.shields.io/badge/Hugging%20Face-0b1220?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face">
-  <img src="https://img.shields.io/badge/LoRA-0b1220?style=flat-square" alt="LoRA">
-  <img src="https://img.shields.io/badge/scikit--learn-0b1220?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/XGBoost-0b1220?style=flat-square" alt="XGBoost">
-  <img src="https://img.shields.io/badge/LightGBM-0b1220?style=flat-square" alt="LightGBM">
-  <img src="https://img.shields.io/badge/SHAP-0b1220?style=flat-square" alt="SHAP">
-  <img src="https://img.shields.io/badge/CLIP-0b1220?style=flat-square" alt="CLIP">
-  <img src="https://img.shields.io/badge/Segment%20Anything-0b1220?style=flat-square" alt="Segment Anything">
-  <img src="https://img.shields.io/badge/FAISS-0b1220?style=flat-square" alt="FAISS">
+  <img src="https://img.shields.io/badge/PyTorch-000000?style=for-the-badge&logo=pytorch" alt="PyTorch">
+  <img src="https://img.shields.io/badge/Hugging%20Face-000000?style=for-the-badge&logo=huggingface" alt="Hugging Face">
+  <img src="https://img.shields.io/badge/LoRA-000000?style=for-the-badge" alt="LoRA">
+  <img src="https://img.shields.io/badge/scikit--learn-000000?style=for-the-badge&logo=scikitlearn" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/XGBoost-000000?style=for-the-badge" alt="XGBoost">
+  <img src="https://img.shields.io/badge/LightGBM-000000?style=for-the-badge" alt="LightGBM">
+  <img src="https://img.shields.io/badge/SHAP-000000?style=for-the-badge" alt="SHAP">
+  <img src="https://img.shields.io/badge/CLIP-000000?style=for-the-badge" alt="CLIP">
+  <img src="https://img.shields.io/badge/Segment%20Anything-000000?style=for-the-badge" alt="Segment Anything">
+  <img src="https://img.shields.io/badge/FAISS-000000?style=for-the-badge" alt="FAISS">
 </p>
 <p>
-  <img src="https://img.shields.io/badge/Apache%20Kafka-0b1220?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka">
-  <img src="https://img.shields.io/badge/Apache%20Spark-0b1220?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark">
-  <img src="https://img.shields.io/badge/Apache%20Airflow-0b1220?style=flat-square&logo=apacheairflow&logoColor=white" alt="Apache Airflow">
-  <img src="https://img.shields.io/badge/dbt-0b1220?style=flat-square&logo=dbt&logoColor=white" alt="dbt">
-  <img src="https://img.shields.io/badge/Apache%20Iceberg-0b1220?style=flat-square" alt="Apache Iceberg">
-  <img src="https://img.shields.io/badge/Trino-0b1220?style=flat-square&logo=trino&logoColor=white" alt="Trino">
-  <img src="https://img.shields.io/badge/PostgreSQL%20%2B%20pgvector-0b1220?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL + pgvector">
-  <img src="https://img.shields.io/badge/FastAPI-0b1220?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Next.js-0b1220?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/WebGPU-0b1220?style=flat-square" alt="WebGPU">
-  <img src="https://img.shields.io/badge/WebAssembly-0b1220?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly">
+  <img src="https://img.shields.io/badge/Apache%20Kafka-000000?style=for-the-badge&logo=apachekafka" alt="Apache Kafka">
+  <img src="https://img.shields.io/badge/Apache%20Spark-000000?style=for-the-badge&logo=apachespark" alt="Apache Spark">
+  <img src="https://img.shields.io/badge/Apache%20Airflow-000000?style=for-the-badge&logo=apacheairflow" alt="Apache Airflow">
+  <img src="https://img.shields.io/badge/dbt-000000?style=for-the-badge&logo=dbt" alt="dbt">
+  <img src="https://img.shields.io/badge/Apache%20Iceberg-000000?style=for-the-badge" alt="Apache Iceberg">
+  <img src="https://img.shields.io/badge/Trino-000000?style=for-the-badge&logo=trino" alt="Trino">
+  <img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs" alt="Next.js">
+  <img src="https://img.shields.io/badge/WebGPU-000000?style=for-the-badge" alt="WebGPU">
+  <img src="https://img.shields.io/badge/WebAssembly-000000?style=for-the-badge&logo=webassembly" alt="WebAssembly">
 </p>
 <p>
-  <img src="https://img.shields.io/badge/AWS-0b1220?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS">
-  <img src="https://img.shields.io/badge/Terraform-0b1220?style=flat-square&logo=terraform&logoColor=white" alt="Terraform">
-  <img src="https://img.shields.io/badge/Docker-0b1220?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/GitHub%20Actions-0b1220?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Prometheus-0b1220?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus">
-  <img src="https://img.shields.io/badge/Grafana-0b1220?style=flat-square&logo=grafana&logoColor=white" alt="Grafana">
+  <img src="https://img.shields.io/badge/AWS-000000?style=for-the-badge" alt="AWS">
+  <img src="https://img.shields.io/badge/Terraform-000000?style=for-the-badge&logo=terraform" alt="Terraform">
+  <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker" alt="Docker">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-000000?style=for-the-badge&logo=githubactions" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Prometheus-000000?style=for-the-badge&logo=prometheus" alt="Prometheus">
+  <img src="https://img.shields.io/badge/Grafana-000000?style=for-the-badge&logo=grafana" alt="Grafana">
 </p>
 
 <br>
