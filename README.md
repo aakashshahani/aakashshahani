@@ -65,7 +65,7 @@ An exchange and matching engine in C++, tested on real market data.
 
 ## Now
 
-- **AI/ML Engineer at USF's CSSAI Lab.** Benchmarking frontier LLMs as annotators of negotiation strategy, reaching macro-F1 0.79 on 1,030 human-labeled turns, ahead of every trained baseline. Paper under review at *Computers in Human Behavior*.
+- **AI/ML Engineer at USF's Bellini College of AI, Cybersecurity & Computing.** Benchmarking frontier LLMs as annotators of negotiation strategy, reaching macro-F1 0.79 on 1,030 human-labeled turns, ahead of every trained baseline. Paper under review at *Computers in Human Behavior*.
 - **Before that:** software engineering intern at Premium Toys, building a Python service that posts about 15,000 multi-currency transactions a month into the accounting system (still running), and machine learning research intern at USF.
 - **B.S. Computer Science**, University of South Florida.
 - **Open to** software, quant and trading systems, ML and data engineering roles.
