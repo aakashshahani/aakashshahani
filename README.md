@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Aakash Shahani, software and ML engineer in Tampa, Florida. A dotted world map at night with arcs from Hong Kong to Hyderabad to Tampa." width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Aakash Shahani, software and ML engineer in Tampa, Florida, beside a dotted world map at night." width="100%"></p>
 
 <p align="center">I build trading systems, machine learning models and data pipelines, and test each one on real data: the matching engine on a full Nasdaq trading day, the 3D renderer against the paper it reimplements, the market-data recorder against Coinbase's own numbers. Every project below runs live in your browser.</p>
 

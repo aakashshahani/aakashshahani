@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="t d">
   <title id="t">Aakash Shahani, software and ML engineer</title>
-  <desc id="d">A dotted world map at night with arcs from Hong Kong to Hyderabad to Tampa.</desc>
+  <desc id="d">A dotted world map at night with arcs drawing between three cities.</desc>
   <defs>
     <radialGradient id="glow" cx="72%" cy="45%" r="60%">
       <stop offset="0" stop-color="#0b1a33" stop-opacity="0.9"/>
@@ -27,8 +27,7 @@
     <circle class="ring a" cx="877.6" cy="107.7" r="4"/><circle class="city" cx="877.6" cy="107.7" r="3.6"/>
     <circle class="ring b" cx="822.1" cy="115.4" r="4"/><circle class="city" cx="822.1" cy="115.4" r="3.6"/>
     <circle class="ring c" cx="571.8" cy="98.8" r="4"/><circle class="city" cx="571.8" cy="98.8" r="3.6"/>
-    <text x="44" y="112" fill="#e9ecf0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="800" letter-spacing="-1.4">Aakash Shahani</text>
-    <text x="46" y="150" fill="#a4abb6" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18">Software and ML engineer in Tampa, Florida</text>
-    <text x="46" y="190" fill="#5fe3c8" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14">Hong Kong  to  Hyderabad  to  Tampa</text>
+    <text x="44" y="122" fill="#e9ecf0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="800" letter-spacing="-1.4">Aakash Shahani</text>
+    <text x="46" y="160" fill="#a4abb6" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18">Software and ML engineer in Tampa, Florida</text>
   </g>
 </svg>
