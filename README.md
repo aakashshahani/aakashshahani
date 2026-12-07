@@ -1,8 +1,12 @@
-# Aakash Shahani
+<p align="center"><img src="assets/banner.svg" alt="Aakash Shahani, software and ML engineer in Tampa, Florida. A dotted world map at night with arcs from Hong Kong to Hyderabad to Tampa." width="100%"></p>
 
-Software and ML engineer in Tampa, Florida. I build trading systems, machine learning models and data pipelines. Each project below is tested on real data: the matching engine on a full Nasdaq trading day, the 3D renderer against the paper it reimplements, the market-data recorder against Coinbase's own numbers. Each README also lists the mistakes I found.
+<p align="center">I build trading systems, machine learning models and data pipelines, and test each one on real data: the matching engine on a full Nasdaq trading day, the 3D renderer against the paper it reimplements, the market-data recorder against Coinbase's own numbers. Every project below runs live in your browser.</p>
 
-[Portfolio: all nine projects running live](https://aakashshahani.vercel.app) &nbsp;|&nbsp; [LinkedIn](https://linkedin.com/in/aakash-shahani) &nbsp;|&nbsp; [aakashshahani76@gmail.com](mailto:aakashshahani76@gmail.com)
+<p align="center">
+  <a href="https://aakashshahani.github.io"><img src="https://img.shields.io/badge/Portfolio-aakashshahani.github.io-0b1a33?style=for-the-badge&labelColor=03050a" alt="Portfolio: aakashshahani.github.io"></a>
+  <a href="https://linkedin.com/in/aakash-shahani"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:aakashshahani76@gmail.com"><img src="https://img.shields.io/badge/Email-aakashshahani76%40gmail.com-03050a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: aakashshahani76@gmail.com"></a>
+</p>
 
 ## Built from scratch
 
@@ -49,13 +53,15 @@ An exchange and matching engine in C++, tested on real market data.
 
 ## More projects
 
-- **[ScholarLens](https://github.com/aakashshahani/ScholarLens)** ([live](https://scholarlens-research.vercel.app)): Agentic RAG platform that finds contradictions between research papers at macro-F1 0.79, with over 90% of LLM calls cut by a retrieval pre-filter.
-- **[UrbanFlow](https://github.com/aakashshahani/urbanflow)** ([see the map](https://urbanflow-nyc.vercel.app)): Data lakehouse on AWS (Airflow, Apache Iceberg on S3, a dbt star schema, Athena and Trino), where partitioning cut bytes scanned by 97%.
-- **[PokerSim](https://github.com/aakashshahani/pokersim)** ([play it](https://pokersim-ai.vercel.app)): A platform for testing AI agents under hidden information. Tool-calling LLM agents play poker and a sealed-bid auction, scored with bb/100 confidence intervals and an Elo ladder, and the auction recovers known game theory. The live table runs in your browser: the Python engine compiled to WebAssembly.
-- **[TradePulse](https://github.com/aakashshahani/tradepulse)** ([watch it live](https://tradepulse-live.vercel.app)): Live Coinbase trades through Kafka and Spark Structured Streaming into OHLC candles, exactly once, proven by a mid-stream crash test.
-- **[FraudGuard](https://github.com/aakashshahani/fraudguard)** ([see the trade-off](https://fraudguard-ml.vercel.app)): Fraud model on 590K IEEE-CIS transactions under a leakage-free protocol, reaching PR-AUC about 15 times the base rate, served in 2.3 ms.
-- **[NewsRec](https://github.com/aakashshahani/newsrec)** ([try it](https://newsrec.vercel.app)): Cold-start news recommender whose two-tower retriever beats ID-based baselines by 0.124 AUC, served from FAISS at 1.2 ms p99, and running live in your browser.
-- **[protein-binding-esm-lora](https://github.com/aakashshahani/protein-binding-esm-lora)** ([see it in 3D](https://protein-binding-sites.vercel.app)): ESM-2 fine-tuned with LoRA to predict small-molecule binding sites on proteins, within 0.034 MCC of the published method; also found 46% train-test leakage in the standard benchmark.
+| Project | What it does | Built with | Try it |
+|---|---|---|---|
+| [ScholarLens](https://github.com/aakashshahani/ScholarLens) | Agentic RAG platform that finds contradictions between research papers at macro-F1 0.79, with over 90% of LLM calls cut by a retrieval pre-filter | FastAPI, Next.js, pgvector, Claude API | [live](https://scholarlens-research.vercel.app) |
+| [UrbanFlow](https://github.com/aakashshahani/urbanflow) | Data lakehouse for NYC taxi trips on AWS, where partitioning cut bytes scanned by 97% | Airflow, dbt, Apache Iceberg, Athena, Trino, Terraform | [see the map](https://urbanflow-nyc.vercel.app) |
+| [PokerSim](https://github.com/aakashshahani/pokersim) | Testing AI agents under hidden information: tool-calling LLM agents play poker and a sealed-bid auction, scored with confidence intervals and an Elo ladder | Python, LangGraph, FastAPI, Pyodide | [play it](https://pokersim-ai.vercel.app) |
+| [TradePulse](https://github.com/aakashshahani/tradepulse) | Live Coinbase trades into OHLC candles, exactly once, proven by a mid-stream crash test | Kafka, Spark Structured Streaming, PostgreSQL, Grafana | [watch it live](https://tradepulse-live.vercel.app) |
+| [FraudGuard](https://github.com/aakashshahani/fraudguard) | Fraud model on 590K IEEE-CIS transactions under a leakage-free protocol, PR-AUC about 15 times the base rate, served in 2.3 ms | XGBoost, SHAP, FastAPI, Docker | [see the trade-off](https://fraudguard-ml.vercel.app) |
+| [NewsRec](https://github.com/aakashshahani/newsrec) | Cold-start news recommender whose two-tower retriever beats ID-based baselines by 0.124 AUC, served from FAISS at 1.2 ms p99 | PyTorch, FAISS, FastAPI | [try it](https://newsrec.vercel.app) |
+| [protein-binding-esm-lora](https://github.com/aakashshahani/protein-binding-esm-lora) | ESM-2 fine-tuned with LoRA to predict small-molecule binding sites, within 0.034 MCC of the published method; found 46% train-test leakage in the standard benchmark | PyTorch, ESM-2, LoRA | [see it in 3D](https://protein-binding-sites.vercel.app) |
 
 ## Now
 
@@ -66,10 +72,47 @@ An exchange and matching engine in C++, tested on real market data.
 
 ## Toolbox
 
-- **Languages:** Python, C++, CUDA, TypeScript, SQL, WGSL
-- **ML:** PyTorch, Hugging Face, LoRA, scikit-learn, XGBoost, LightGBM, SHAP, CLIP, Segment Anything, FAISS
-- **Systems and data:** Kafka, Spark, Airflow, dbt, Apache Iceberg, Trino, PostgreSQL and pgvector, FastAPI, Next.js, WebGPU, WebAssembly
-- **Infrastructure:** AWS, Terraform, Docker, GitHub Actions, Prometheus and Grafana
+<p>
+  <img src="https://img.shields.io/badge/Python-0b1220?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/C%2B%2B-0b1220?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/CUDA-0b1220?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA">
+  <img src="https://img.shields.io/badge/TypeScript-0b1220?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/SQL-0b1220?style=flat-square" alt="SQL">
+  <img src="https://img.shields.io/badge/WGSL-0b1220?style=flat-square" alt="WGSL">
+</p>
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-0b1220?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/Hugging%20Face-0b1220?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face">
+  <img src="https://img.shields.io/badge/LoRA-0b1220?style=flat-square" alt="LoRA">
+  <img src="https://img.shields.io/badge/scikit--learn-0b1220?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/XGBoost-0b1220?style=flat-square" alt="XGBoost">
+  <img src="https://img.shields.io/badge/LightGBM-0b1220?style=flat-square" alt="LightGBM">
+  <img src="https://img.shields.io/badge/SHAP-0b1220?style=flat-square" alt="SHAP">
+  <img src="https://img.shields.io/badge/CLIP-0b1220?style=flat-square" alt="CLIP">
+  <img src="https://img.shields.io/badge/Segment%20Anything-0b1220?style=flat-square" alt="Segment Anything">
+  <img src="https://img.shields.io/badge/FAISS-0b1220?style=flat-square" alt="FAISS">
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Apache%20Kafka-0b1220?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka">
+  <img src="https://img.shields.io/badge/Apache%20Spark-0b1220?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark">
+  <img src="https://img.shields.io/badge/Apache%20Airflow-0b1220?style=flat-square&logo=apacheairflow&logoColor=white" alt="Apache Airflow">
+  <img src="https://img.shields.io/badge/dbt-0b1220?style=flat-square&logo=dbt&logoColor=white" alt="dbt">
+  <img src="https://img.shields.io/badge/Apache%20Iceberg-0b1220?style=flat-square" alt="Apache Iceberg">
+  <img src="https://img.shields.io/badge/Trino-0b1220?style=flat-square&logo=trino&logoColor=white" alt="Trino">
+  <img src="https://img.shields.io/badge/PostgreSQL%20%2B%20pgvector-0b1220?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL + pgvector">
+  <img src="https://img.shields.io/badge/FastAPI-0b1220?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Next.js-0b1220?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/WebGPU-0b1220?style=flat-square" alt="WebGPU">
+  <img src="https://img.shields.io/badge/WebAssembly-0b1220?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly">
+</p>
+<p>
+  <img src="https://img.shields.io/badge/AWS-0b1220?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS">
+  <img src="https://img.shields.io/badge/Terraform-0b1220?style=flat-square&logo=terraform&logoColor=white" alt="Terraform">
+  <img src="https://img.shields.io/badge/Docker-0b1220?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-0b1220?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Prometheus-0b1220?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus">
+  <img src="https://img.shields.io/badge/Grafana-0b1220?style=flat-square&logo=grafana&logoColor=white" alt="Grafana">
+</p>
 
 <br>
 
