@@ -55,6 +55,7 @@ An exchange and matching engine in C++, tested on real market data.
 
 | Project | What it does | Built with | Try it |
 |---|---|---|---|
+| [jobhunt](https://github.com/aakashshahani/jobhunt) | An MCP server that lets Claude run a job search: 4,770 postings from 31 sources in 91 s, red flags dropped with quoted evidence, and one-page resumes built only from fact-checked bullets (a rewording that adds a number is rejected before it compiles) | Python, MCP, SQLite, LaTeX | [try the guard](https://aakashshahani.github.io/work/jobhunt) |
 | [ScholarLens](https://github.com/aakashshahani/ScholarLens) | Agentic RAG platform that finds contradictions between research papers at macro-F1 0.79, with over 90% of LLM calls cut by a retrieval pre-filter | FastAPI, Next.js, pgvector, Claude API | [live](https://scholarlens-research.vercel.app) |
 | [UrbanFlow](https://github.com/aakashshahani/urbanflow) | Data lakehouse for NYC taxi trips on AWS, where partitioning cut bytes scanned by 97% | Airflow, dbt, Apache Iceberg, Athena, Trino, Terraform | [see the map](https://urbanflow-nyc.vercel.app) |
 | [PokerSim](https://github.com/aakashshahani/pokersim) | Testing AI agents under hidden information: tool-calling LLM agents play poker and a sealed-bid auction, scored with confidence intervals and an Elo ladder | Python, LangGraph, FastAPI, Pyodide | [play it](https://pokersim-ai.vercel.app) |
