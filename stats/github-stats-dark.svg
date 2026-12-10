@@ -9,17 +9,17 @@
   <text x="25" y="88" fill="#8b949e" font-size="12" font-weight="600" font-family="Segoe UI, Arial" letter-spacing="1">MOST USED LANGUAGES</text>
   <rect x="25" y="96" width="410" height="9" rx="4.5" fill="#161b22"/>
   <clipPath id="r"><rect x="25" y="96" width="410" height="9" rx="4.5"/></clipPath>
-  <g clip-path="url(#r)"><rect x="25.0" y="96" width="231.4" height="9" fill="#3572A5"/><rect x="256.4" y="96" width="100.8" height="9" fill="#3178c6"/><rect x="357.2" y="96" width="28.5" height="9" fill="#f34b7d"/><rect x="385.7" y="96" width="14.0" height="9" fill="#e34c26"/><rect x="399.7" y="96" width="12.2" height="9" fill="#563d7c"/><rect x="412.0" y="96" width="11.3" height="9" fill="#f1e05a"/><rect x="423.3" y="96" width="4.6" height="9" fill="#8b949e"/><rect x="427.9" y="96" width="2.4" height="9" fill="#8b949e"/></g>
+  <g clip-path="url(#r)"><rect x="25.0" y="96" width="232.7" height="9" fill="#3572A5"/><rect x="257.7" y="96" width="100.0" height="9" fill="#3178c6"/><rect x="357.7" y="96" width="28.3" height="9" fill="#f34b7d"/><rect x="386.0" y="96" width="13.9" height="9" fill="#e34c26"/><rect x="399.9" y="96" width="12.2" height="9" fill="#563d7c"/><rect x="412.1" y="96" width="11.3" height="9" fill="#f1e05a"/><rect x="423.4" y="96" width="4.5" height="9" fill="#8b949e"/><rect x="427.9" y="96" width="2.4" height="9" fill="#8b949e"/></g>
   
       <circle cx="30" cy="128" r="5" fill="#3572A5"/>
       <text x="41" y="132" fill="#c9d1d9" font-size="13" font-family="Segoe UI, Arial">Python</text>
-      <text x="218" y="132" fill="#8b949e" font-size="12" text-anchor="end" font-family="Segoe UI, Arial">56.4%</text>
+      <text x="218" y="132" fill="#8b949e" font-size="12" text-anchor="end" font-family="Segoe UI, Arial">56.8%</text>
       <circle cx="235" cy="128" r="5" fill="#3178c6"/>
       <text x="246" y="132" fill="#c9d1d9" font-size="13" font-family="Segoe UI, Arial">TypeScript</text>
-      <text x="423" y="132" fill="#8b949e" font-size="12" text-anchor="end" font-family="Segoe UI, Arial">24.6%</text>
+      <text x="423" y="132" fill="#8b949e" font-size="12" text-anchor="end" font-family="Segoe UI, Arial">24.4%</text>
       <circle cx="30" cy="152" r="5" fill="#f34b7d"/>
       <text x="41" y="156" fill="#c9d1d9" font-size="13" font-family="Segoe UI, Arial">C++</text>
-      <text x="218" y="156" fill="#8b949e" font-size="12" text-anchor="end" font-family="Segoe UI, Arial">7.0%</text>
+      <text x="218" y="156" fill="#8b949e" font-size="12" text-anchor="end" font-family="Segoe UI, Arial">6.9%</text>
       <circle cx="235" cy="152" r="5" fill="#e34c26"/>
       <text x="246" y="156" fill="#c9d1d9" font-size="13" font-family="Segoe UI, Arial">HTML</text>
       <text x="423" y="156" fill="#8b949e" font-size="12" text-anchor="end" font-family="Segoe UI, Arial">3.4%</text>
